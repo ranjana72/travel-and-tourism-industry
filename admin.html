@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Travel Tourism</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="logo">GlobeTrek Admin</div>
+        <a class="active" href="#overview">Dashboard</a>
+        <a href="#dest">Destinations</a>
+        <a href="#users">Users</a>
+        <a href="#bookings">Bookings</a>
+        <a href="#notify">Notifications</a>
+        <a href="#reports">Reports</a>
+      </aside>
+      <main class="admin-main">
+        <section id="overview" class="section">
+          <h2>Overview</h2>
+          <div class="cards-row">
+            <article class="card">
+              <p class="muted">Total Bookings</p>
+              <h3>1,248</h3>
+            </article>
+            <article class="card">
+              <p class="muted">Active Users</p>
+              <h3>18,230</h3>
+            </article>
+            <article class="card">
+              <p class="muted">Destinations</p>
+              <h3>42</h3>
+            </article>
+            <article class="card">
+              <p class="muted">Support Tickets</p>
+              <h3>12</h3>
+            </article>
+          </div>
+        </section>
+
+        <section id="dest" class="section">
+          <div class="inline" style="justify-content:space-between; width:100%;">
+            <h2>Manage Destinations</h2>
+            <button class="btn outline" type="button" onclick="openModal('Use this modal to add/edit destinations.')">Add Destination</button>
+          </div>
+          <div class="card" style="overflow-x:auto;">
+            <table class="table">
+              <thead>
+                <tr><th>Name</th><th>Location</th><th>Category</th><th>Price</th><th>Action</th></tr>
+              </thead>
+              <tbody id="adminDest"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="users" class="section">
+          <h2>Manage Users</h2>
+          <div class="card" style="overflow-x:auto;">
+            <table class="table">
+              <thead><tr><th>Name</th><th>Email</th><th>Status</th></tr></thead>
+              <tbody id="adminUsers"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="bookings" class="section">
+          <h2>Manage Bookings</h2>
+          <div class="card" id="bookingAdmin">
+            <article class="inline">
+              <div style="flex:1;">BK-1024 · Bali · 2 guests · 2025-02-12</div>
+              <span class="badge warning">Upcoming</span>
+              <button class="btn outline">View</button>
+            </article>
+            <article class="inline" style="margin-top:10px;">
+              <div style="flex:1;">BK-1025 · Kyoto · 1 guest · 2024-12-20</div>
+              <span class="badge success">Completed</span>
+              <button class="btn outline">View</button>
+            </article>
+          </div>
+        </section>
+
+        <section id="notify" class="section">
+          <h2>Global Notifications</h2>
+          <div id="notifyList" class="grid" style="grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));"></div>
+        </section>
+
+        <section id="reports" class="section">
+          <h2>Reports</h2>
+          <div id="reportList" class="grid" style="grid-template-columns:1fr;"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <p class="modal-message">Message</p>
+        <button class="btn close-modal" type="button">Close</button>
+      </div>
+    </div>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

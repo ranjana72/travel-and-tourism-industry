@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | GlobeTrek</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html">GlobeTrek</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="booking.html">Book</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn outline" href="register.html">Register</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section">
+      <div class="card" style="max-width: 520px; margin: 0 auto;">
+        <h2>Welcome back</h2>
+        <p class="section-lead">Sign in to manage your bookings and trips.</p>
+        <form id="loginForm">
+          <div class="input-group">
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" type="email" placeholder="you@mail.com" required />
+          </div>
+          <div class="input-group">
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" placeholder="••••••" required />
+          </div>
+          <button class="btn" type="submit">Login</button>
+        </form>
+        <p style="margin-top:12px;">New here? <a href="register.html">Create an account</a></p>
+      </div>
+    </main>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <p class="modal-message">Message</p>
+        <button class="btn close-modal" type="button">Close</button>
+      </div>
+    </div>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

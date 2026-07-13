@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Trip | GlobeTrek</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html">Travel Tourism</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a class="active" href="booking.html">Book</a>
+          <a href="booking-history.html">History</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn outline auth-guest" href="login.html">Login</a>
+          <span class="auth-user">Hi, <span class="user-name">Traveler</span></span>
+          <button class="btn outline logout-btn auth-user" type="button">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section">
+      <div class="grid">
+        <article class="card">
+          <h2>Booking Details</h2>
+          <p class="section-lead">Auto-filled user data and live pricing.</p>
+          <form id="bookingForm">
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" type="text" required />
+              </div>
+              <div class="input-group">
+                <label for="email">Email</label>
+                <input id="email" type="email" required />
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="destinationSelect">Destination</label>
+                <select id="destinationSelect">
+                  <option value="1">Santorini, Greece</option>
+                  <option value="2">Kyoto, Japan</option>
+                  <option value="3">Bali, Indonesia</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label for="date">Date</label>
+                <input id="date" type="date" required />
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="guests">Guests</label>
+                <input id="guests" type="number" min="1" value="2" />
+              </div>
+              <div class="input-group">
+                <label>Extras</label>
+                <div class="checkbox-group">
+                  <label><input type="checkbox" /> Airport pickup</label>
+                  <label><input type="checkbox" /> Travel insurance</label>
+                </div>
+              </div>
+            </div>
+            <div class="inline">
+              <div>Live Price:</div>
+              <div id="priceOutput" class="price-output">$0</div>
+            </div>
+            <button class="btn" type="submit">Confirm Booking</button>
+          </form>
+        </article>
+        <article class="card">
+          <h3>Booking Perks</h3>
+          <ul style="color:var(--muted); line-height:1.8;">
+            <li>• Flexible cancellation on most stays</li>
+            <li>• 24/7 chat & call support</li>
+            <li>• Price alerts and fare drop monitoring</li>
+            <li>• Carbon offset options</li>
+          </ul>
+          <div style="margin-top:14px;">
+            <a class="btn outline" href="booking-history.html">View History</a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <p class="modal-message">Message</p>
+        <button class="btn close-modal" type="button">Close</button>
+      </div>
+    </div>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destination Detail | travel Tourism</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a class="logo" href="index.html">TravelTourism</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="booking.html">Book</a>
+          <a href="reviews.html">Reviews</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn outline auth-guest" href="login.html">Login</a>
+          <span class="auth-user">Hi, <span class="user-name">Traveler</span></span>
+          <button class="btn outline logout-btn auth-user" type="button">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section">
+      <section class="card" id="detailGallery">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+          <button id="galleryPrev" class="btn outline" type="button">‹</button>
+          <h2 style="flex:1;">Featured Destination</h2>
+          <button id="galleryNext" class="btn outline" type="button">›</button>
+        </div>
+        <img src="" alt="Gallery" />
+        <div class="meta" style="margin-top:10px;">
+          <div class="caption tag">Santorini, Greece</div>
+          <a class="btn" href="booking.html">Book Now</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="grid">
+          <article class="card">
+            <h3>About this trip</h3>
+            <p class="muted">
+              Whitewashed villages, caldera sunsets, blue domes, and Mediterranean cuisine.
+              Guided walking tours, winery tastings, and hidden beaches included.
+            </p>
+            <ul style="margin-top:10px; color:var(--muted);">
+              <li>• 5 days stay with breakfast</li>
+              <li>• Private transfers and ferry tickets</li>
+              <li>• Optional yacht cruise add-on</li>
+            </ul>
+          </article>
+          <article class="card">
+  <h3>Reviews</h3>
+
+  <div class="review-card">
+    <div class="author">
+      <img class="avatar" src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=400&q=60" alt="Guest" />
+      <div><strong>Rohan</strong><div class="rating">★ 5</div></div>
+    </div>
+    <p>The Himalayas are even more breathtaking in person! Trekking to Annapurna was unforgettable.</p>
+  </div>
+            <div class="review-card">
+              <div class="author">
+                <img class="avatar" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=60" alt="Guest" />
+                <div><strong>Leon</strong><div class="rating">★ 4</div></div>
+              </div>
+              <p>Clean stays and great guides. Would book again.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <p class="modal-message">Message</p>
+        <button class="btn close-modal" type="button">Close</button>
+      </div>
+    </div>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+
